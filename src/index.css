@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "DM Sans", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-obsidian: #0d090a;
+  --color-espresso: #151010;
+  --color-bronze: #2a1f1c;
+  --color-champagne: #f5e4be;
+  --color-champagne-hover: #f9eed2;
+  --color-ink: #f5f1ec;
+  --color-ink-muted: #b7aea8;
+  --color-ink-subtle: #8f8680;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-obsidian);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-obsidian);
+    color: var(--color-ink);
+    overflow-x: clip;
+    min-height: 100vh;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: var(--color-champagne);
+  }
+}
+
+/* Soft radial vignette mask for seamless cutout jewelry inside hero glass cards */
+.hero-product-mask {
+  -webkit-mask-image: radial-gradient(ellipse 84% 84% at 50% 50%, #000 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse 84% 84% at 50% 50%, #000 58%, transparent 100%);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d090a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2f2523;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #463834;
+}

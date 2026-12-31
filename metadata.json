@@ -1,0 +1,6 @@
+{
+  "name": "Luna Atelier",
+  "description": "Handcrafted fine jewelry designed to capture light, elegance, and the moments that matter most.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
